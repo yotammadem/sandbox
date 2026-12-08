@@ -7,7 +7,7 @@
 # venue=Bitstamp
 # interval=1d
 # timezone=UTC
-# frozen_at=2026-12-06
+# frozen_at=2026-12-07
 # incremental_update_source=Bitstamp Public API v2 OHLC /api/v2/ohlc/btcusd/
 date,open,high,low,close,volume
 2012-01-01,4.58,5.0,4.58,5.0,21.602
@@ -5464,3 +5464,4 @@ date,open,high,low,close,volume
 2026-12-04,52760.50,53530.00,41666.00,45413.76,8627.38737289
 2026-12-05,45438.51,45870.71,40782.16,43025.04,5762.17406478
 2026-12-06,43024.50,47278.22,42891.84,46405.63,3089.21557192
+2026-12-07,46384.76,48730.00,45840.02,47408.34,3812.46546356
